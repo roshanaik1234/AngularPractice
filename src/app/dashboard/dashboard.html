@@ -1,0 +1,84 @@
+<!-- <p>Heloooooo</p> -->
+<app-header></app-header>
+
+<div class="dashBoardSlider">
+    <div class="sliderContainer">
+        <div class="sliderWrapper" [style.transform]="'translateX(-' + (currentSlide * 100) + '%)'">
+            <div class="slide" *ngFor="let slide of slides">
+                <img [src]="slide" alt="Slider Image" class="sliderImage">
+            </div>
+        </div>
+        
+        <!-- Navigation Arrows -->
+        <button class="nav-btn prev-btn" (click)="prevSlide()">&#10094;</button>
+        <button class="nav-btn next-btn" (click)="nextSlide()">&#10095;</button>
+        
+        <!-- Dots Indicators -->
+        <div class="dots">
+            <span *ngFor="let slide of slides; let i = index" 
+                  class="dot" 
+                  [class.active]="i === currentSlide"
+                  (click)="goToSlide(i)"></span>
+        </div>
+    </div>
+</div>
+
+<div class="headerOptionCard">
+    <div class="optionalContainer">
+        <div class="sboptionalContainer">iiiiii</div>
+        <div class="sboptionalContainer">jjjj</div>
+        <div class="sboptionalContainer">kkkkk</div>
+        <div class="sboptionalContainer">lllll</div>
+        <div class="sboptionalContainer">mmmmm</div>
+    </div>
+</div>
+
+<div>
+    <div style="padding: 5px 22%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    background: #f0f0f0;
+    width: 50%;
+    white-space: nowrap;
+    margin-top: 11px;">Roshan Naik</div>
+</div>
+<div class="headerOptionCard">
+    <div class="optionalContainer" style="width: 65%;">
+        <div class="sboptionalContainer"><div></div><div>100</div></div>
+        <div class="sboptionalContainer">10*10</div>
+        <div class="sboptionalContainer">10*10</div>
+        <div class="sboptionalContainer">10*10</div>
+        <div class="sboptionalContainer">10*10</div>
+    </div>
+</div>
+<div class="headerOptionCard">
+    <div class="optionalContainer" style="width: 65%;">
+        <div class="sboptionalContainer">10*10</div>
+        <div class="sboptionalContainer">10*10</div>
+        <div class="sboptionalContainer">10*10</div>
+        <div class="sboptionalContainer">10*10</div>
+        <div class="sboptionalContainer">10*10</div>
+    </div>
+</div>
+
+<div class="headerOptionCard">
+    <div class="optionalContainer" style="width: 65%;">
+        <div class="sboptionalContainer">10*10</div>
+        <div class="sboptionalContainer">10*10</div>
+        <div class="sboptionalContainer">10*10</div>
+        <div class="sboptionalContainer">10*10</div>
+        <div class="sboptionalContainer">10*10</div>
+    </div>
+</div>
+
+<div class="headerOptionCard">
+    <div class="optionalContainer" style="width: 65%;">
+        <div class="sboptionalContainer">10*10</div>
+        <div class="sboptionalContainer">10*10</div>
+        <div class="sboptionalContainer">10*10</div>
+        <div class="sboptionalContainer">10*10</div>
+        <div class="sboptionalContainer">10*10</div>
+    </div>
+</div>
+

@@ -1,0 +1,16 @@
+<div class="timerCont">
+  <p>{{date | date:'hh:mm:ss a'}}</p>
+  <p>{{time}}</p>
+  <p>
+    {{date}}
+  </p>
+
+  <button (click)="startTimer()">Start</button>
+  <button (click)="stopTimer()">Stop</button>
+  <button (click)="resetTimer()">Reset</button>
+</div>
+
+<div class="inputEvent">
+    <input type="text" (input)="handleInput($event)" placeholder="Type something..." />
+    <!-- <p>You typed: {{ inputValue }}</p> -->
+</div>
