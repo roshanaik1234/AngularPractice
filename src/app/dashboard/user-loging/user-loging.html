@@ -1,0 +1,71 @@
+<p>User Login Works!</p>
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-6 offset-md-3">
+
+      <h2>Login</h2>
+
+      <div class="form-group">
+        <label>Username</label>
+        <input
+          type="text"
+          class="form-control"
+          placeholder="Enter username"
+          [(ngModel)]="username"
+        >
+      </div>
+
+      <div class="form-group">
+        <label>Password</label>
+        <input
+          type="password"
+          class="form-control"
+          placeholder="Enter password"
+          [(ngModel)]="password"
+        >
+      </div>
+
+      <button class="btn btn-primary" (click)="HandelSubmit()">
+        Login
+      </button>
+
+    </div>
+  </div>
+</div>
+
+<div>
+    <p>Username: {{ userData[0].name }}</p>
+    <p>Password: {{ password }}</p>
+</div>
+
+<div>
+<div *ngFor="let item of userData; let i = index" style="border: 1px solid black;">
+   <p>{{i + 1}}</p> 
+  <p style="border: 1px dotted black;">Name: {{item.name}}</p>
+  <p style="border: 1px dotted black;">Email: {{item.email}}</p>
+  <p style="border: 1px dotted black;">City: {{item.address.city}}</p>
+  <p style="border: 1px dotted black;">Company: {{item.company.name}}</p>
+</div>
+</div>
+
+ <input
+  type="text"
+  class="form-control"
+  placeholder="Enter username"
+  [(ngModel)]="user"
+/>
+
+
+
+
+
+<input
+  type="text"
+  class="form-control"
+  placeholder="Enter username"
+  [(ngModel)]="dummyuser"
+  maxlength="50"
+/>
+
+<b>{{ dummyuser }}</b>

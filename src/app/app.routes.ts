@@ -7,11 +7,13 @@ import { Counter } from './counter/counter';
 import { Timer } from './timer/timer';
 import { Dashboard } from './dashboard/dashboard';
 import { Contact } from './dashboard/contact/contact';
+import { UserLoging } from './dashboard/user-loging/user-loging';
 
 
 export const routes: Routes = [
   { path: '', component: Login },
   { path: 'about', component: About },
+  { path:'login', component: UserLoging },
   { path: 'contact', component: Contact },
   { path: 'profile', component: Profile },
   { path: 'counter', component: Counter },
